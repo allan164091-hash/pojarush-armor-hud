@@ -1,0 +1,14 @@
+id = "pojarush_armor_hud"
+name = "PR Armor HUD"
+version = "1.0.0"
+description = "Shows the durability left on your four armor pieces in a corner of the screen, with icons and colored numbers."
+
+authors = ["Dirt"]
+api = "0.1"
+side = "client"
+capabilities = ["game-read", "render"]
+experimental = ["render"]
+minecraft = "26.3"
+
+[translations.pt_br]
+description = "Mostra a durabilidade restante das 4 peças de armadura em um canto da tela, com ícones e números coloridos."
